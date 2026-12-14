@@ -59,44 +59,15 @@
           </div>
         </article>
       </div>
-
-      <!-- private parties -->
-      <div
-        v-reveal
-        class="mt-16 grid grid-cols-1 items-center gap-6 rounded-[1.75rem] border border-flow-stroke bg-flow-secondary/60 p-6 md:grid-cols-[auto_1fr_auto] md:gap-8 md:p-8"
-      >
-        <span class="grid size-16 place-items-center rounded-2xl bg-accent-500 text-base-0">
-          <n-icon name="party" size="2rem" />
-        </span>
-        <div>
-          <h3 class="font-display text-2xl md:text-3xl">{{ PRIVATE_PARTIES.title }}</h3>
-          <p class="mt-2 max-w-2xl text-base-0/70">{{ PRIVATE_PARTIES.description }}</p>
-        </div>
-        <n-button :href="enquiryLink" external color="cream" size="lg">
-          <n-icon name="whatsapp" size="1.25em" />
-          {{ PRIVATE_PARTIES.cta }}
-        </n-button>
-      </div>
     </div>
   </section>
 </template>
 
 <script setup lang="ts">
-import { computed } from 'vue'
-import { NButton, NEyebrow, NHeading, NIcon, NTag, NTornEdge } from '@/components/n'
-import { useBranchStore } from '@/stores/branch-store'
-import { whatsappLink } from '@/utils/links'
+import { NEyebrow, NHeading, NIcon, NTag, NTornEdge } from '@/components/n'
 import { vReveal } from '@/utils/reveal'
 import { zonedNow } from '@/utils/time'
-import { PRIVATE_PARTIES, WEEKLY_SPECIALS, WEEKLY_SPECIALS_INTRO } from '../../domain/specials'
+import { WEEKLY_SPECIALS, WEEKLY_SPECIALS_INTRO } from '../../domain/specials'
 
-const branchStore = useBranchStore()
 const today = zonedNow().weekday
-
-const enquiryLink = computed(() =>
-  whatsappLink(
-    branchStore.branch.whatsappIntl,
-    `Hello Ejanla ${branchStore.branch.name}, I'd like to enquire about a private party / corporate catering.`,
-  ),
-)
 </script>

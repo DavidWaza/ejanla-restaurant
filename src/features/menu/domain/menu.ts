@@ -36,6 +36,12 @@ export const MENU_CATEGORIES: MenuCategory[] = [
 
 const img = (uuid: string) => media(`menu/${uuid}.webp`)
 
+/** Pills set into the menu headline after "Fire-grilled" and "seafood-loaded". */
+export const MENU_HEADLINE_PHOTOS = {
+  grilled: img('98f0a0e1-30c8-4fba-a8c8-c5bdc2a6e1f1'),
+  seafood: img('fa9d7636-fd36-4f91-8b6f-f6205bee3839'),
+} as const
+
 /**
  * The full menu as published on ejanla-website.vercel.app. Every branch serves
  * the same list; prices are in Naira and "may vary slightly by branch".

@@ -4,6 +4,11 @@ export const SHORTLETS = {
   location: 'Wuse Zone 4, Abuja',
   eyebrow: 'Ejanla Shortlet Apartments · Abuja',
   title: 'Dine in style. Stay in luxury.',
+  /** Pills set into the headline after "style" and "luxury". */
+  headlinePhotos: {
+    dine: media('abuja/2ee9e16d-2aec-407f-a9fc-ab97f1b556c1.webp'),
+    stay: media('shortlets/da6b4ffb-71f5-4e9e-b13e-8567b5890e63.webp'),
+  },
   body: 'Book a stay at our Wuse Zone 4 shortlet apartments and keep the Ejanla experience going all night, with the flagship restaurant and lounge right at your doorstep.',
   perks: [
     'Moments from the Ejanla Abuja flagship restaurant & lounge',

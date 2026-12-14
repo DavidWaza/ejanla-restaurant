@@ -34,7 +34,14 @@
       <!-- copy -->
       <div v-reveal="120" class="order-1 lg:order-2">
         <n-eyebrow surface="dark">{{ SHORTLETS.eyebrow }}</n-eyebrow>
-        <n-heading id="shortlets-title" class="mt-4">{{ SHORTLETS.title }}</n-heading>
+        <n-heading id="shortlets-title" class="mt-4"
+          >Dine in
+          <n-inline-photo :src="SHORTLETS.headlinePhotos.dine" :tilt="-3" surface="dark" after=".">style</n-inline-photo>
+          Stay in
+          <n-inline-photo :src="SHORTLETS.headlinePhotos.stay" position="50% 45%" :tilt="3" surface="dark" after="."
+            >luxury</n-inline-photo
+          ></n-heading
+        >
         <p class="mt-5 max-w-xl text-base-0/75 md:text-lg">{{ SHORTLETS.body }}</p>
 
         <ul class="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -64,7 +71,7 @@
 </template>
 
 <script setup lang="ts">
-import { NButton, NEyebrow, NHeading, NIcon, NTornEdge } from '@/components/n'
+import { NButton, NEyebrow, NHeading, NIcon, NInlinePhoto, NTornEdge } from '@/components/n'
 import { getBranch } from '@/features/branches/domain/branches'
 import type { IconName } from '@/utils/icons'
 import { telLink, whatsappLink } from '@/utils/links'

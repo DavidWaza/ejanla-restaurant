@@ -1,6 +1,6 @@
 <template>
   <section id="gallery" class="paper relative py-20 md:py-28" aria-labelledby="gallery-title">
-    <n-torn-edge edge="top" class="text-flow-primary" :seed="31" />
+    <n-torn-edge edge="top" class="text-base-100" :seed="31" />
 
     <div class="mx-auto max-w-7xl px-5 sm:px-8">
       <div v-reveal class="max-w-3xl">

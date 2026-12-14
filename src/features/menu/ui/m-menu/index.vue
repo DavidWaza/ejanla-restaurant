@@ -4,7 +4,14 @@
       <header class="grid grid-cols-1 gap-6 md:grid-cols-[1fr_auto] md:items-end">
         <div v-reveal>
           <n-eyebrow>The Menu</n-eyebrow>
-          <n-heading id="menu-title" class="mt-4 max-w-3xl">Fire-grilled, seafood-loaded, never ordinary.</n-heading>
+          <n-heading id="menu-title" class="mt-4 max-w-3xl"
+            ><n-inline-photo :src="MENU_HEADLINE_PHOTOS.grilled" :tilt="-4" after=",">Fire-grilled</n-inline-photo
+            >{{ ' ' }}
+            <n-inline-photo :src="MENU_HEADLINE_PHOTOS.seafood" position="50% 62%" :tilt="3" after=","
+              >seafood-loaded</n-inline-photo
+            >
+            never ordinary.</n-heading
+          >
           <p class="mt-4 max-w-xl text-base-500">Prices in Naira and may vary slightly by branch.</p>
         </div>
 
@@ -100,13 +107,13 @@
 
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { NButton, NChip, NEyebrow, NHeading, NIcon, NInput, NSelect } from '@/components/n'
+import { NButton, NChip, NEyebrow, NHeading, NIcon, NInlinePhoto, NInput, NSelect } from '@/components/n'
 import { BRANCHES } from '@/features/branches/domain/branches'
 import { useBranchStore } from '@/stores/branch-store'
 import { vReveal } from '@/utils/reveal'
 import { useMediaQuery } from '@/utils/use-media-query'
 import { useMenuBrowser, type CategoryFilter } from '../../application/use-menu-browser'
-import { MENU_CATEGORIES } from '../../domain/menu'
+import { MENU_CATEGORIES, MENU_HEADLINE_PHOTOS } from '../../domain/menu'
 import MMenuCard from './card.vue'
 import MMenuMobile from './mobile.vue'
 

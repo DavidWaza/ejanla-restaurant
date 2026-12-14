@@ -5,6 +5,7 @@
     <bd-vibe />
     <m-menu />
     <sp-specials />
+    <ca-catering />
     <ce-gallery />
     <br-branches />
     <sl-shortlets />
@@ -20,6 +21,7 @@
 import BdVibe from '@/features/brand/ui/bd-vibe/index.vue'
 import BkBooking from '@/features/booking/ui/bk-booking/index.vue'
 import BrBranches from '@/features/branches/ui/br-branches/index.vue'
+import CaCatering from '@/features/catering/ui/ca-catering/index.vue'
 import CeGallery from '@/features/celebrations/ui/ce-gallery/index.vue'
 import CtBag from '@/features/cart/ui/ct-bag/index.vue'
 import HHero from '@/features/hero/ui/h-hero/index.vue'

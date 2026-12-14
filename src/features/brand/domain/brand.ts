@@ -29,6 +29,7 @@ export const VIBE_STATS = [
 export const NAV_LINKS = [
   { id: 'menu', label: 'Menu' },
   { id: 'specials', label: 'Specials' },
+  { id: 'catering', label: 'Catering' },
   { id: 'gallery', label: 'Gallery' },
   { id: 'branches', label: 'Branches' },
   { id: 'shortlets', label: 'Shortlets' },

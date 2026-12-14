@@ -55,9 +55,3 @@ export const WEEKLY_SPECIALS: WeeklySpecial[] = [
   },
 ]
 
-export const PRIVATE_PARTIES = {
-  title: 'Private Parties & Corporate Catering',
-  description:
-    'Birthdays, team dinners, launches and owambe-size orders. We handle the fish, the platters and the vibes.',
-  cta: 'Enquire on WhatsApp',
-}
