@@ -1,0 +1,254 @@
+/*
+ * Design tokens — the single source of truth for the Ejanla design system.
+ *
+ * Follows ARCHITECTURE.md §2: raw hex lives in :root, `@theme inline` maps it to
+ * utilities, and `--color-*: initial` wipes Tailwind's stock palette. That means
+ * `bg-slate-500` or `text-white` render NOTHING here — use the ramps below.
+ *
+ * Ramp shape is fixed: 50 background · 100/150 border · 500 solid · 600 hover.
+ *   base    cream → kelp-black ink (text, surfaces, borders)
+ *   accent  Ejanla flame orange, from the logo (primary actions)
+ *   green   kelp, from the deep-green reference (calm surfaces, success)
+ *   red     destructive / errors
+ *   yellow  ember amber (highlights, "tonight")
+ *   flow-*  the after-dark brand surfaces (hero, footer, drawers)
+ */
+@import 'tailwindcss';
+
+@theme inline {
+  --color-*: initial;
+
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --color-base-0: var(--base-0);
+  --color-base-50: var(--base-50);
+  --color-base-100: var(--base-100);
+  --color-base-150: var(--base-150);
+  --color-base-400: var(--base-400);
+  --color-base-500: var(--base-500);
+  --color-base-550: var(--base-550);
+  --color-base-600: var(--base-600);
+  --color-base-900: var(--base-900);
+  --color-base-950: var(--base-950);
+
+  --color-accent-50: var(--accent-50);
+  --color-accent-100: var(--accent-100);
+  --color-accent-150: var(--accent-150);
+  --color-accent-500: var(--accent-500);
+  --color-accent-600: var(--accent-600);
+
+  --color-green-50: var(--green-50);
+  --color-green-100: var(--green-100);
+  --color-green-150: var(--green-150);
+  --color-green-500: var(--green-500);
+  --color-green-600: var(--green-600);
+
+  --color-red-50: var(--red-50);
+  --color-red-100: var(--red-100);
+  --color-red-150: var(--red-150);
+  --color-red-500: var(--red-500);
+  --color-red-600: var(--red-600);
+
+  --color-yellow-50: var(--yellow-50);
+  --color-yellow-100: var(--yellow-100);
+  --color-yellow-150: var(--yellow-150);
+  --color-yellow-500: var(--yellow-500);
+  --color-yellow-600: var(--yellow-600);
+
+  --color-flow-primary: var(--flow-primary);
+  --color-flow-secondary: var(--flow-secondary);
+  --color-flow-s2: var(--flow-s2);
+  --color-flow-s3: var(--flow-s3);
+  --color-flow-stroke: var(--flow-stroke);
+
+  --font-*: initial;
+  --font-display: 'Gloock', 'Georgia', serif;
+  --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-hand: 'Caveat Brush', 'Segoe Print', cursive;
+
+  --breakpoint-*: initial;
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 80rem;
+  --breakpoint-2xl: 96rem;
+
+  --radius-sm: calc(var(--radius) - 6px);
+  --radius-md: calc(var(--radius) - 3px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 6px);
+  --radius-2xl: calc(var(--radius) + 14px);
+
+  --ease-out-back: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  :root {
+    --base-0: #fffaf2;
+    --base-50: #f7efe1;
+    --base-100: #efe3cd;
+    --base-150: #e2d3b7;
+    --base-400: #a39a86;
+    --base-500: #77705f;
+    --base-550: #565447;
+    --base-600: #3b3f37;
+    --base-900: #14231e;
+    --base-950: #0b1512;
+
+    --accent-50: #fff1e8;
+    --accent-100: #ffdcc7;
+    --accent-150: #ffc29f;
+    --accent-500: #f0681d;
+    --accent-600: #d2530c;
+
+    --green-50: #e9f1ec;
+    --green-100: #d2e3d9;
+    --green-150: #b0cdbd;
+    --green-500: #2e6b55;
+    --green-600: #1e4d3d;
+
+    --red-50: #fdecea;
+    --red-100: #f9d2cd;
+    --red-150: #f2b0a8;
+    --red-500: #cf3a2b;
+    --red-600: #ad2b1f;
+
+    --yellow-50: #fef6e4;
+    --yellow-100: #fde8b8;
+    --yellow-150: #f9d488;
+    --yellow-500: #eba53a;
+    --yellow-600: #c9861d;
+
+    --flow-primary: #173a31;
+    --flow-secondary: #21473c;
+    --flow-s2: #0f2721;
+    --flow-s3: #2b5a4c;
+    --flow-stroke: #35604f;
+
+    --radius: 1rem;
+    --header-h: 4.25rem;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--header-h) + 3.5rem);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-base-50 text-base-900 font-sans antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    @apply bg-accent-500 text-base-0;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent-500;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Film grain over dark surfaces — kills the flat "rendered" look. */
+  .grain {
+    position: relative;
+    isolation: isolate;
+  }
+  .grain::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.09;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* Paper texture for cream sections. */
+  .paper {
+    background-color: var(--base-50);
+    background-image:
+      radial-gradient(circle at 18% 12%, rgb(240 104 29 / 0.05), transparent 40%),
+      radial-gradient(circle at 85% 80%, rgb(46 107 85 / 0.06), transparent 45%);
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Scroll reveal, driven by the v-reveal directive. */
+  [data-reveal] {
+    opacity: 0;
+    transform: translateY(28px);
+    transition:
+      opacity 0.8s var(--ease-out-expo),
+      transform 0.9s var(--ease-out-expo);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  [data-reveal='in'] {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes flicker {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  45% {
+    opacity: 0.72;
+  }
+  60% {
+    opacity: 0.95;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.6em) rotate(2deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes bump {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.28);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
