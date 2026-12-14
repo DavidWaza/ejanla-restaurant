@@ -6,7 +6,7 @@
   >
     <n-torn-edge edge="top" class="text-base-100" :seed="41" />
 
-    <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-[1fr_1.05fr] lg:gap-16">
+    <div class="mx-auto grid grid-cols-1 max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-[1fr_1.05fr] lg:gap-16">
       <!-- photo stack -->
       <div v-reveal class="relative order-2 lg:order-1">
         <div class="grid grid-cols-6 grid-rows-6 gap-3 aspect-[5/4]">
@@ -37,7 +37,7 @@
         <n-heading id="shortlets-title" class="mt-4">{{ SHORTLETS.title }}</n-heading>
         <p class="mt-5 max-w-xl text-base-0/75 md:text-lg">{{ SHORTLETS.body }}</p>
 
-        <ul class="mt-8 grid gap-3 sm:grid-cols-2">
+        <ul class="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
           <li
             v-for="(perk, i) in SHORTLETS.perks"
             :key="perk"

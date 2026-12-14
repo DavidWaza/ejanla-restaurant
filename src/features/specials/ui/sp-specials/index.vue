@@ -63,7 +63,7 @@
       <!-- private parties -->
       <div
         v-reveal
-        class="mt-16 grid items-center gap-6 rounded-[1.75rem] border border-flow-stroke bg-flow-secondary/60 p-6 md:grid-cols-[auto_1fr_auto] md:gap-8 md:p-8"
+        class="mt-16 grid grid-cols-1 items-center gap-6 rounded-[1.75rem] border border-flow-stroke bg-flow-secondary/60 p-6 md:grid-cols-[auto_1fr_auto] md:gap-8 md:p-8"
       >
         <span class="grid size-16 place-items-center rounded-2xl bg-accent-500 text-base-0">
           <n-icon name="party" size="2rem" />

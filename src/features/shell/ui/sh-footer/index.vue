@@ -3,7 +3,7 @@
     <n-torn-edge edge="top" class="text-base-0" :seed="61" />
 
     <div class="mx-auto max-w-7xl px-5 sm:px-8">
-      <div class="grid gap-12 lg:grid-cols-[1.1fr_2fr]">
+      <div class="grid grid-cols-1 gap-12 lg:grid-cols-[1.1fr_2fr]">
         <div>
           <sh-wordmark />
           <p class="mt-5 max-w-xs text-base-0/70">{{ BRAND.footerLine }}</p>
@@ -26,7 +26,7 @@
           </div>
         </div>
 
-        <div class="grid gap-8 sm:grid-cols-3">
+        <div class="grid grid-cols-1 gap-8 sm:grid-cols-3">
           <div v-for="b in BRANCHES" :key="b.id" class="text-sm">
             <p class="font-display text-xl">{{ b.name }}</p>
             <p class="mt-2 leading-snug text-base-0/60">{{ b.address }}</p>

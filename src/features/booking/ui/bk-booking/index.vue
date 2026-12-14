@@ -2,7 +2,7 @@
   <section id="book" class="paper relative scroll-mt-[var(--header-h)] py-20 md:py-28" aria-labelledby="book-title">
     <n-torn-edge edge="top" class="text-flow-s2" :seed="53" />
 
-    <div class="mx-auto grid max-w-7xl gap-10 px-5 sm:px-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
+    <div class="mx-auto grid grid-cols-1 max-w-7xl gap-10 px-5 sm:px-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
       <div v-reveal>
         <n-eyebrow>{{ BOOKING_COPY.eyebrow }}</n-eyebrow>
         <n-heading id="book-title" class="mt-4">{{ BOOKING_COPY.title }}</n-heading>
@@ -30,7 +30,7 @@
         novalidate
         @submit.prevent="submit"
       >
-        <div class="grid gap-5 sm:grid-cols-2">
+        <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
           <n-field class="sm:col-span-2">
             <n-label>Branch</n-label>
             <n-segmented
@@ -59,7 +59,7 @@
 
           <n-field>
             <n-label for="book-date">Date</n-label>
-            <n-input id="book-date" v-model="date" type="date" :min="todayIso" :aria-invalid="showErrors && !date" />
+            <n-date-input id="book-date" v-model="date" :min="todayIso" :aria-invalid="showErrors && !date" />
           </n-field>
 
           <n-field>
@@ -117,6 +117,7 @@ import {
   NField,
   NHeading,
   NIcon,
+  NDateInput,
   NInput,
   NLabel,
   NQuantity,

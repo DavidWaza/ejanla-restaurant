@@ -1,7 +1,7 @@
 <template>
   <section id="menu" class="paper relative pt-6 pb-16 md:pb-28" aria-labelledby="menu-title">
     <div class="mx-auto max-w-7xl px-5 sm:px-8">
-      <header class="grid gap-6 md:grid-cols-[1fr_auto] md:items-end">
+      <header class="grid grid-cols-1 gap-6 md:grid-cols-[1fr_auto] md:items-end">
         <div v-reveal>
           <n-eyebrow>The Menu</n-eyebrow>
           <n-heading id="menu-title" class="mt-4 max-w-3xl">Fire-grilled, seafood-loaded, never ordinary.</n-heading>
@@ -78,7 +78,7 @@
           <h3 class="font-display text-2xl text-base-900 md:text-3xl">{{ group.category.name }}</h3>
           <p v-if="group.category.note" class="font-hand text-lg text-accent-600">{{ group.category.note }}</p>
         </div>
-        <div class="mt-5 grid gap-3 sm:gap-4 md:grid-cols-2 md:gap-5 lg:grid-cols-3">
+        <div class="mt-5 grid grid-cols-1 gap-3 sm:gap-4 md:grid-cols-2 md:gap-5 lg:grid-cols-3">
           <m-menu-card
             v-for="(item, i) in group.items"
             :key="item.id"

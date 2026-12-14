@@ -66,7 +66,7 @@
       <!-- plan a celebration -->
       <form
         v-reveal
-        class="relative mt-14 grid gap-6 overflow-hidden rounded-[1.75rem] bg-accent-500 p-6 text-base-0 md:grid-cols-[1.1fr_1fr] md:items-end md:p-10"
+        class="relative mt-14 grid grid-cols-1 gap-6 overflow-hidden rounded-[1.75rem] bg-accent-500 p-6 text-base-0 md:grid-cols-[1.1fr_1fr] md:items-end md:p-10"
         @submit.prevent="plan"
       >
         <svg
@@ -83,7 +83,7 @@
           <h3 class="font-display text-3xl md:text-4xl">{{ CELEBRATIONS_COPY.planTitle }}</h3>
           <p class="mt-3 max-w-md text-base-0/85">{{ CELEBRATIONS_COPY.planBody }}</p>
         </div>
-        <div class="relative grid gap-3 sm:grid-cols-2">
+        <div class="relative grid grid-cols-1 gap-3 sm:grid-cols-2">
           <n-field>
             <n-label for="plan-branch" class="text-base-0/80">Branch</n-label>
             <n-select id="plan-branch" :model-value="planBranch" @update:model-value="onPlanBranch">
@@ -92,7 +92,7 @@
           </n-field>
           <n-field>
             <n-label for="plan-date" class="text-base-0/80">Date</n-label>
-            <n-input id="plan-date" v-model="planDate" type="date" :min="todayIso" />
+            <n-date-input id="plan-date" v-model="planDate" :min="todayIso" />
           </n-field>
           <n-button type="submit" color="ink" size="lg" block class="sm:col-span-2">
             <n-icon name="celebrate" />
@@ -106,7 +106,7 @@
 
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { NButton, NChip, NEyebrow, NField, NHeading, NIcon, NInput, NLabel, NSelect, NTornEdge } from '@/components/n'
+import { NButton, NChip, NDateInput, NEyebrow, NField, NHeading, NIcon, NLabel, NSelect, NTornEdge } from '@/components/n'
 import { BRANCHES, getBranch, isBranchId, type BranchId } from '@/features/branches/domain/branches'
 import { useBranchStore } from '@/stores/branch-store'
 import { useUiStore } from '@/stores/ui-store'

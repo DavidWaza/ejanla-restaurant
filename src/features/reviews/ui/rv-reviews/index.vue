@@ -8,7 +8,7 @@
     @focusin="paused = true"
     @focusout="paused = false"
   >
-    <div class="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
+    <div class="mx-auto grid grid-cols-1 max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
       <div v-reveal>
         <n-eyebrow>{{ REVIEWS_COPY.eyebrow }}</n-eyebrow>
         <n-heading id="reviews-title" class="mt-4">{{ REVIEWS_COPY.title }}</n-heading>

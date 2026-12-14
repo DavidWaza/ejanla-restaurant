@@ -1,7 +1,7 @@
 <template>
   <section class="paper relative" aria-labelledby="vibe-title">
     <div class="mx-auto max-w-7xl px-5 pt-14 pb-16 sm:px-8 md:pt-20 md:pb-24">
-      <div class="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
+      <div class="grid grid-cols-1 gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
         <div v-reveal>
           <n-eyebrow>Ejanla Vibe &amp; Events</n-eyebrow>
           <n-heading id="vibe-title" class="mt-4">The Ejanla Vibe</n-heading>

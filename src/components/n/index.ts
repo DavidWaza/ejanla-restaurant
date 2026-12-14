@@ -2,6 +2,7 @@
 export { default as NButton } from './button/NButton.vue'
 export { buttonVariants } from './button/button-variants'
 export { default as NChip } from './chip/NChip.vue'
+export { default as NDateInput } from './field/NDateInput.vue'
 export { default as NEyebrow } from './section/NEyebrow.vue'
 export { default as NField } from './field/NField.vue'
 export { default as NHeading } from './section/NHeading.vue'

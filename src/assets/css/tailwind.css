@@ -142,6 +142,36 @@
     text-rendering: optimizeLegibility;
   }
 
+  /*
+   * iOS Safari gives date/time inputs an intrinsic min-width and centred text,
+   * and ignores `height` unless the native appearance is removed. Without this
+   * an empty date field pushes its card off the right edge of the screen.
+   */
+  input[type='date'],
+  input[type='time'] {
+    -webkit-appearance: none;
+    appearance: none;
+    min-width: 0;
+    display: block;
+  }
+  /* NDateInput draws its own calendar icon; keep the native picker button clickable over it */
+  input[type='date'] {
+    position: relative;
+  }
+  input[type='date']::-webkit-calendar-picker-indicator {
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: 2.75rem;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+  }
+  input[type='date']::-webkit-date-and-time-value,
+  input[type='time']::-webkit-date-and-time-value {
+    text-align: left;
+    margin: 0;
+  }
+
   ::selection {
     @apply bg-accent-500 text-base-0;
   }

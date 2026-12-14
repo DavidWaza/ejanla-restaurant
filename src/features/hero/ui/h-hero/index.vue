@@ -19,7 +19,7 @@
     <div ref="stage" class="absolute inset-0 -z-10" />
 
     <div
-      class="mx-auto grid max-w-7xl gap-10 px-5 pt-[calc(var(--header-h)+2.5rem)] pb-24 sm:px-8 md:pb-32 lg:min-h-[min(100svh,960px)] lg:grid-cols-[1.08fr_0.92fr] lg:items-center lg:gap-6 lg:pt-[calc(var(--header-h)+2.5rem)]"
+      class="mx-auto grid grid-cols-1 max-w-7xl gap-10 px-5 pt-[calc(var(--header-h)+2.5rem)] pb-24 sm:px-8 md:pb-32 lg:min-h-[min(100svh,960px)] lg:grid-cols-[1.08fr_0.92fr] lg:items-center lg:gap-6 lg:pt-[calc(var(--header-h)+2.5rem)]"
     >
       <!-- copy -->
       <!-- min-w-0: the branch-chip scroller must not widen the grid column -->
